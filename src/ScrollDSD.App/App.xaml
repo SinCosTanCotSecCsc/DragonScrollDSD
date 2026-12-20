@@ -1,0 +1,20 @@
+﻿<Application x:Class="ScrollDSD.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ScrollDSD.App"
+             ShutdownMode="OnMainWindowClose">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Theme.xaml"/>
+                <ResourceDictionary Source="Themes/Controls.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <local:StateToBackgroundConverter x:Key="StateBg"/>
+            <local:StateToForegroundConverter x:Key="StateFg"/>
+            <local:SourceToBackgroundConverter x:Key="SourceBg"/>
+            <local:SourceToForegroundConverter x:Key="SourceFg"/>
+            <local:BoolToVisibilityConverter x:Key="BoolToVis"/>
+            <local:StringNotEmptyToVisibilityConverter x:Key="StringToVis"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

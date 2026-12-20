@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>DragonScrollDSD</AssemblyName>
+    <RootNamespace>ScrollDSD.App</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>1.5.0</Version>
+    <FileVersion>1.5.0.0</FileVersion>
+    <Product>龙语译坊 · DragonScroll DSD Studio</Product>
+    <AssemblyTitle>龙语译坊 — Skyrim DSD 自动汉化工作台</AssemblyTitle>
+    <Company>DragonScroll</Company>
+    <Description>Skyrim ESP/ESM 插件自动 DSD 汉化桌面工具</Description>
+    <NeutralLanguage>zh-CN</NeutralLanguage>
+    <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\app_icon_256.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScrollDSD.Core\ScrollDSD.Core.csproj" />
+  </ItemGroup>
+
+</Project>
